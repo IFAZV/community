@@ -45,7 +45,6 @@ public class HomeController {
                 discussPosts.add(map);
             }
         }
-        //将map传入index.html
         model.addAttribute("discussPosts", discussPosts);
         //model.addAttribute("page", page); 依照方法开头注释，已自动执行
         return "/index";
