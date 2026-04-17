@@ -18,4 +18,8 @@ public interface DiscussPostMapper {
     //用于查询行数，返回行数
     int selectDiscussPostRows(@Param("userId") int userId);
 
+    int insertDiscussPost(DiscussPost discussPost);
+
+    DiscussPost selectDiscussPostById(int id);
+
 }
